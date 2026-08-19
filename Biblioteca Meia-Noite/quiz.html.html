@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteca da Meia-Noite — Qual livro combina com você?</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Cormorant+Garamond:wght@400;500;600&family=Cinzel:wght@500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/estilo.css" />
+</head>
+<body>
+
+  <div class="container-app">
+
+    <!-- ===================== TELA 1 — INTRODUÇÃO ===================== -->
+    <section id="tela-intro" class="tela-intro">
+      <span class="tela-intro__vela">🕯</span>
+      <p class="tela-intro__eyebrow">Biblioteca da Meia-Noite</p>
+      <h1 class="tela-intro__titulo">Qual livro te escolheu?</h1>
+      <p class="tela-intro__descricao">
+        Entre as estantes infinitas desta biblioteca, existe um único livro
+        feito sob medida para a sua personalidade. Quinze perguntas separam
+        você dessa descoberta. Respire fundo — a vela já está acesa.
+      </p>
+      <button id="btn-iniciar" class="botao">Iniciar jornada</button>
+    </section>
+
+    <!-- ===================== TELA 2 — QUIZ ===================== -->
+    <section id="tela-quiz" class="tela-quiz escondido">
+
+      <!-- Vela de progresso: a cera derrete conforme o quiz avança -->
+      <div class="vela-progresso">
+        <span class="vela-progresso__chama"></span>
+        <div class="vela-progresso__corpo">
+          <div id="vela-cera" class="vela-progresso__cera"></div>
+        </div>
+        <span class="vela-progresso__base"></span>
+      </div>
+
+      <div id="cartao-pergunta" class="cartao-pergunta">
+        <p id="contador-perguntas"></p>
+        <h2 id="pergunta-texto"></h2>
+        <div id="lista-alternativas" class="lista-alternativas"></div>
+      </div>
+    </section>
+
+    <!-- ===================== TELA 3 — RESULTADO ===================== -->
+    <!-- Preenchida dinamicamente por resultado.js -->
+    <section id="tela-resultado" class="tela-resultado escondido"></section>
+
+  </div>
+
+  <!-- Ordem importa: dados primeiro, depois motores, depois main.js -->
+  <script src="js/livros.js"></script>
+  <script src="js/perguntas.js"></script>
+  <script src="js/resultado.js"></script>
+  <script src="js/quiz.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Biblioteca Meia-Noite</title>
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+<header>
+
+    <div class="logo">
+
+        <h1>📚 Biblioteca Meia-Noite</h1>
+
+        <p>Para cada alma uma escrita, para cada leitor uma leitura</p>
+
+    </div>
+
+    <nav>
+
+        <a href="#">Início</a>
+        <a href="#">Explorar</a>
+        <a href="#">Quizzes</a>
+
+    </nav>
+
+    <div class="acoes">
+
+        <input
+            type="text"
+            placeholder="Pesquisar livros..."
+        >
+
+        <button>Entrar</button>
+
+    </div>
+
+</header>
+
+<main>
+
+    <!-- BANNER -->
+
+    <section class="banner">
+
+        <div class="banner-texto">
+
+            <span class="destaque">
+                📖 Livro em destaque
+            </span>
+
+            <h2 id="titulo-banner">
+                A Biblioteca da Meia-Noite
+            </h2>
+
+            <p id="frase-banner" class="citacao">
+
+                "Entre a vida e a morte existe uma biblioteca infinita,
+                e cada livro representa uma vida que poderia ter sido vivida."
+
+            </p>
+
+            <div class="botoes">
+
+                <button class="principal">
+                    Encontrar meu livro
+                </button>
+
+                <button class="secundario">
+                    Conhecer o livro
+                </button>
+
+            </div>
+
+        </div>
+
+        <div class="banner-livro">
+
+            <img
+    id="capa-banner"
+    src="img/capas/biblioteca-meia-noite.jpg"
+    alt="Livro em destaque">
+
+        </div>
+
+    </section>
+
+    <!-- LIVROS DA SEMANA -->
+
+    <section class="livros-semana">
+
+    <h2>📚 Livros da Semana</h2>
+
+    <p>
+        Obras selecionadas para inspirar sua próxima leitura.
+    </p>
+
+    <div class="controle-livros">
+
+        <button id="anterior">◀</button>
+
+        <div class="cards" id="lista-livros">
+
+        </div>
+
+        <button id="proximo">▶</button>
+
+    </div>
+
+</section>
+
+</main>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
